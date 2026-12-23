@@ -1,5 +1,8 @@
 ## v0.9.1 (Unreleased)
 
+SECURITY:
+* fix: new Function App zip [v1.0.4](modules/terraform-zscc-function-app-azure/zscaler_cc_function_app.zip) pinning `certifi` to 2026.10.18 so the packaged CA bundle no longer trusts the distrusted AAA Certificate Services and eMudhra emSign root CAs; also updates `urllib3` to 2.8.0, `requests` to 2.34.2 and `azure-identity` to 1.27.1 (ZTW-22273)
+
 ENHANCEMENTS:
 * add new `fips_enabled` variable for enabling FIPS mode via userdata
 * bump `hashicorp/azurerm` provider constraint to `>= 3.108.0, < 5.0.0` across examples and modules
